@@ -1,11 +1,11 @@
 # Unreal Engine
-
-## Importing FBX files
+##Getting started with your first character
+### Importing FBX files
 For import files into UE follow this guide:
 
 `https://docs.unrealengine.com/4.27/en-US/WorkingWithContent/Importing/FBX/FullScene/`
 
-## How to animate a simple run, walk and jump sequence in unreal
+### How to animate a simple run, walk and jump sequence in unreal
 Watch this guide on YouTube:
 
 `https://www.youtube.com/watch?v=1K-Hyu4Xn3g&ab_channel=MattAspland`
