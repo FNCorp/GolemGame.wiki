@@ -6,7 +6,7 @@ For import files into UE follow this guide:
 `https://docs.unrealengine.com/4.27/en-US/WorkingWithContent/Importing/FBX/FullScene/`
 
 ### How to animate a simple run, walk and jump sequence in unreal
-Watch this guide on YouTube:
+Watch this guide on YouTube. Be aware that this guide does not cover animation sequences in depth, but rather covers how to attach existing animations to an animation blueprint and furthermore thirdperson characters:
 
 `https://www.youtube.com/watch?v=1K-Hyu4Xn3g&ab_channel=MattAspland`
 
