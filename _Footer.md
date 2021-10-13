@@ -1,1 +1,1 @@
-Guhlems are cool!
+A wiki written is time saved.
