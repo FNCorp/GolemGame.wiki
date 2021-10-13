@@ -14,6 +14,14 @@ Else refer to unreals own documentation on how Animation Blueprints work:
 
 `https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/SkeletalMeshAnimation/AnimBlueprints/`
 
+## Voxel plugin
+
+The voxel plugin is a tool to create voxel based world.
+
+### Installation in UE5
+
+Follow this guide on how to install the UE 5 Early Access: `https://www.youtube.com/watch?v=L6H3UVrNiNQ&ab_channel=LaserCakeStudios`
+
 # Zbrush
  
 
